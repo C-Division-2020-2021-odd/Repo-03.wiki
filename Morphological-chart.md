@@ -10,3 +10,5 @@
 |2|Battery| 9 volt battery![](https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcS7qxj0R-ZqnkJy3sl1SlFI3sl617C6SrvXEc209GJsA33q1MWvtWk-gwsUXDCCUrUHf1juY8VfRns&usqp=CAc)|6 volt battery![](https://robu.in/wp-content/uploads/2020/08/4.5-001.jpg)| Power bank![](https://images-na.ssl-images-amazon.com/images/I/81mI9dvL8dL._AC_SL1500_.jpg)|
 |3|Motor| Mini pump![](https://i.ytimg.com/vi/hkfkyTRBWn0/maxresdefault.jpg)|Servo motor![](https://www.damencnc.com/userdata/artikelen/ac-servo-motor-100w-ecma-c20401rs-125303-en-G.jpg)|Small dc pump![](https://www.electronicscomp.com/image/cache/catalog/r385-6-12v-dc-mini-aquarium-water-pump-400x400.jpg)|
 |4|Process completion indicator|Buzzer![](https://images-na.ssl-images-amazon.com/images/I/21eVi5BGyZL.jpg)|LED screen display![](https://images-na.ssl-images-amazon.com/images/I/51jy8enJluL.jpg)|LED indicator![](https://content.speedwaymotors.com/ProductImages/91131054_L_7c8e5960-5274-4579-865c-908f33939085.jpg)|
+## Diagram.
+![](https://user-images.githubusercontent.com/77483841/107018265-3973ad80-67c6-11eb-80ab-b1b2605fe629.jpg)
