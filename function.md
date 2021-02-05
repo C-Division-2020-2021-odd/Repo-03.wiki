@@ -8,5 +8,7 @@
 1. Should not waste chocolate.
 1. Should be able to indicate the processes been completed. 
 1. Should be able to dispense chocolate till the object is removed from the machine.
+### Function tree
+![](https://user-images.githubusercontent.com/77483841/106416715-0e145a00-6478-11eb-87ae-8f170d879d83.png)
 ### Function tree clustering
 ![](https://user-images.githubusercontent.com/77483841/106418300-fd65e300-647b-11eb-8b1d-d850d10f8bd6.png)
