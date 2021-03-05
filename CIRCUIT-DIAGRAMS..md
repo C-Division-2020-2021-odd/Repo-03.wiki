@@ -1,2 +1,3 @@
 # CIRCUIT DIAGRAM
 ![](https://user-images.githubusercontent.com/77063015/110085417-17664e80-7db7-11eb-9f43-4c6b8d3484e7.png)
+![](https://user-images.githubusercontent.com/77063015/110085440-1cc39900-7db7-11eb-9acd-e35c01bfcbd3.png)
