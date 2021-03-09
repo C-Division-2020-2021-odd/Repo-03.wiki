@@ -4,4 +4,5 @@
 ### Storage Unit
 ![](https://user-images.githubusercontent.com/77063015/110421767-235a5500-80c4-11eb-9bd8-66e1619b542b.png)
 ### Interface/Indication Unit
+![](https://user-images.githubusercontent.com/77063015/110421803-2fdead80-80c4-11eb-9393-717ea8875bc3.png)
 ### Dispensing Unit
