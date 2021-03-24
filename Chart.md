@@ -47,8 +47,7 @@
 ## The best Concept selected is-Design Idea 2.
 ![](https://user-images.githubusercontent.com/77063015/110077119-9c4b6b00-7dab-11eb-8df1-af88a12c29be.jpg)
 ## Flow chart
-![](https://user-images.githubusercontent.com/77654743/110087674-f3f0d300-7db9-11eb-8ba0-bcc018fc1d64.png)
-
+![](https://user-images.githubusercontent.com/77654743/112271076-7de8d900-8ca0-11eb-8005-5d28edbe5433.png)
 
                                 
  
