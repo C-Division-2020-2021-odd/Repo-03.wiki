@@ -5,3 +5,4 @@
 ## BILL OF MATERIALS
 ![](https://user-images.githubusercontent.com/77483841/110103274-c01ea900-7dcb-11eb-9a44-57474d355bd4.png)
 ![](https://user-images.githubusercontent.com/77654743/112290008-d4601280-8cb4-11eb-81cc-66288b60bb0a.png)
+## BATTERY SIZING AND MOTOR SIZING
